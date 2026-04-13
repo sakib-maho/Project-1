@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encyclopedia Web App</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="container">
+    <h1>Encyclopedia Web App</h1>
+    <p>Browse a lightweight local knowledge base with search and category filters.</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="searchInput" type="search" placeholder="Search by title, summary, or tag">
+      <select id="categoryFilter">
+        <option value="all">All categories</option>
+      </select>
+    </section>
+
+    <section id="meta" class="meta"></section>
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <template id="cardTemplate">
+    <article class="card">
+      <h2 class="card-title"></h2>
+      <p class="card-summary"></p>
+      <div class="tags"></div>
+    </article>
+  </template>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Django",
+    "category": "Web Framework",
+    "summary": "A high-level Python web framework for building secure and maintainable websites.",
+    "tags": ["python", "backend", "mvc"]
+  },
+  {
+    "id": 2,
+    "title": "Golang",
+    "category": "Programming Language",
+    "summary": "A statically typed programming language designed for simplicity and concurrency.",
+    "tags": ["go", "concurrency", "backend"]
+  },
+  {
+    "id": 3,
+    "title": "REST API",
+    "category": "Architecture",
+    "summary": "An architectural style for designing networked applications using HTTP semantics.",
+    "tags": ["api", "http", "backend"]
+  },
+  {
+    "id": 4,
+    "title": "A* Search",
+    "category": "Algorithm",
+    "summary": "A graph traversal and path search algorithm that finds least-cost paths efficiently.",
+    "tags": ["algorithm", "graph", "pathfinding"]
+  },
+  {
+    "id": 5,
+    "title": "Web Scraping",
+    "category": "Data Collection",
+    "summary": "Automated extraction of data from websites for analytics and automation workflows.",
+    "tags": ["python", "automation", "data"]
+  }
+]
