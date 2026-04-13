@@ -1,5 +1,12 @@
 # Encyclopedia Web App
 
+<!-- BrandCloud:readme-standard -->
+[![Maintained](https://img.shields.io/badge/Maintained-yes-brightgreen.svg)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Showcase](https://img.shields.io/badge/Portfolio-Showcase-blue.svg)](#)
+
+_Part of the `sakib-maho` project showcase series with consistent documentation and quality standards._
+
 Interactive front-end encyclopedia project built with vanilla HTML, CSS, and JavaScript.
 The app loads local JSON data and provides real-time search + category filtering for article browsing.
 
