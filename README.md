@@ -1,49 +1,35 @@
-# Encyclopedia Web App
+# Signal Atlas Encyclopedia Web App
 
-<!-- BrandCloud:readme-standard -->
-[![Maintained](https://img.shields.io/badge/Maintained-yes-brightgreen.svg)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Showcase](https://img.shields.io/badge/Portfolio-Showcase-blue.svg)](#)
+Signal Atlas is a compact front-end knowledge base that turns local JSON content into a polished reading experience. Instead of a thin article grid, the app now supports article drill-down, related-content discovery, and persistent bookmarks for returning to useful entries.
 
-_Part of the `sakib-maho` project showcase series with consistent documentation and quality standards._
+## Highlights
 
-Interactive front-end encyclopedia project built with vanilla HTML, CSS, and JavaScript.
-The app loads local JSON data and provides real-time search + category filtering for article browsing.
+- Search across article title, summary, body, and tags
+- Filter by category
+- Open a full detail view for each article
+- Browse related articles based on shared tags
+- Save bookmarks with `localStorage`
+- Return from detail view back to the main article grid
+- Render all article content from structured JSON
 
-## Features
+## Dataset
 
-- Responsive article grid layout
-- Search by title, summary, or tags
-- Category filter dropdown
-- Local JSON data source (`data/articles.json`)
-- Schema test to validate article dataset quality
+The dataset includes 9 articles spanning multiple technical categories. Each entry contains:
 
-## Quick Start
-
-```bash
-git clone https://github.com/sakib-maho/encyclopedia-web-app.git
-cd encyclopedia-web-app
-python3 -m http.server 8000
-```
-
-Open `http://localhost:8000`.
-
-## Tests
-
-```bash
-python3 -m unittest discover -s tests -p \"test_*.py\"
-```
-
-## License
-
-MIT License. See `LICENSE`.
+- `id`
+- `title`
+- `category`
+- `summary`
+- `body`
+- `tags`
 
 ## Tech Stack
 
 - HTML5
 - CSS3
-- JavaScript (ES6)
-- Python `unittest` for data checks
+- Vanilla JavaScript
+- JSON for article content
+- Python `unittest` for schema and feature validation
 
 ## Project Structure
 
@@ -58,3 +44,27 @@ encyclopedia-web-app/
 └── tests/
     └── test_articles_schema.py
 ```
+
+## Running Locally
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open [http://localhost:8000](http://localhost:8000).
+
+## Running Tests
+
+```bash
+python3 -m unittest discover -s tests -q
+```
+
+The test suite validates the richer article schema and checks that the front-end includes bookmarks, related-article logic, and the detail-view workflow.
+
+## Why This Version Is Stronger
+
+The project now behaves like a real mini knowledge base rather than a simple searchable list. Readers can move between overview and detail contexts, keep reusable references bookmarked, and discover adjacent topics through shared tags.
+
+## License
+
+Released under the MIT License. See `LICENSE` for details.

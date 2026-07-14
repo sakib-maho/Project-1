@@ -1,37 +1,74 @@
 [
   {
-    "id": 1,
+    "id": 301,
     "title": "Django",
     "category": "Web Framework",
-    "summary": "A high-level Python web framework for building secure and maintainable websites.",
-    "tags": ["python", "backend", "mvc"]
+    "summary": "A batteries-included Python framework used to ship secure, data-backed web products quickly.",
+    "body": "Django is a high-level Python web framework that emphasizes convention, reusable components, and a pragmatic development workflow. It ships with an ORM, admin interface, templating system, authentication tools, and mature middleware support, which reduces the amount of setup required for traditional server-rendered applications.\n\nTeams often choose Django when they want strong defaults and long-term maintainability. Its ecosystem supports common business requirements such as content management, forms, permissions, and relational data modeling, making it a frequent fit for internal tools, marketplaces, and editorial products.\n\nAlthough it is frequently associated with monolithic architectures, Django can also power APIs and hybrid applications. With tools like Django REST Framework, it remains relevant for backend services that need clear structure and a stable path from prototype to production.",
+    "tags": ["python", "backend", "orm", "web"]
   },
   {
-    "id": 2,
+    "id": 302,
     "title": "Golang",
     "category": "Programming Language",
-    "summary": "A statically typed programming language designed for simplicity and concurrency.",
-    "tags": ["go", "concurrency", "backend"]
+    "summary": "A compiled language built for clarity, fast tooling, and straightforward concurrency.",
+    "body": "Go, often called Golang, was designed to simplify large-scale software development without sacrificing performance. Its syntax is intentionally minimal, its compiler is fast, and its standard library covers many networking and systems programming needs out of the box.\n\nOne of Go's distinguishing features is its concurrency model. Goroutines and channels allow developers to structure concurrent work without the heavier abstractions found in some other ecosystems, which has made Go popular for APIs, infrastructure services, command-line tools, and platform engineering.\n\nGo tends to reward simple architecture over deep abstraction. Many teams adopt it when they want predictable builds, easy deployment as a single binary, and codebases that remain readable across large groups of contributors.",
+    "tags": ["go", "concurrency", "backend", "tooling"]
   },
   {
-    "id": 3,
+    "id": 303,
     "title": "REST API",
     "category": "Architecture",
-    "summary": "An architectural style for designing networked applications using HTTP semantics.",
-    "tags": ["api", "http", "backend"]
+    "summary": "A resource-oriented approach for networked systems that leans on HTTP verbs and status codes.",
+    "body": "REST is an architectural style for distributed systems that treats server-side information as resources identified by URLs. Clients interact with those resources using standard HTTP methods such as GET, POST, PUT, PATCH, and DELETE, ideally in a stateless manner.\n\nIn practice, REST APIs often succeed when they provide clean naming, predictable response formats, and clear use of status codes. The style also encourages cache-aware design and standard semantics, which can reduce coupling between clients and servers over time.\n\nREST is not the only API pattern available, and many teams blend it with RPC or event-driven systems where appropriate. Even so, it remains a foundational model for public APIs, SaaS integrations, and internal service boundaries because it is widely understood and broadly interoperable.",
+    "tags": ["api", "http", "backend", "integration"]
   },
   {
-    "id": 4,
+    "id": 304,
     "title": "A* Search",
     "category": "Algorithm",
-    "summary": "A graph traversal and path search algorithm that finds least-cost paths efficiently.",
-    "tags": ["algorithm", "graph", "pathfinding"]
+    "summary": "A pathfinding algorithm that balances known cost with an estimate of remaining distance.",
+    "body": "A* search is a best-first graph traversal algorithm that evaluates paths using both the cost already incurred and a heuristic estimate of the remaining distance to the goal. This combination often makes it more efficient than uninformed searches when a good heuristic is available.\n\nThe algorithm is common in route planning, game AI, robotics, and puzzle solving. Its practical performance depends heavily on the heuristic function: if the heuristic is admissible and consistent, A* can guarantee optimal results while avoiding needless exploration.\n\nDespite its reputation as a classic academic algorithm, A* remains highly practical. Engineers still apply it in modern navigation systems, warehouse automation, and simulations where path quality and runtime both matter.",
+    "tags": ["algorithm", "graph", "pathfinding", "ai"]
   },
   {
-    "id": 5,
+    "id": 305,
     "title": "Web Scraping",
     "category": "Data Collection",
-    "summary": "Automated extraction of data from websites for analytics and automation workflows.",
-    "tags": ["python", "automation", "data"]
+    "summary": "Programmatic extraction of website content for analysis, automation, or aggregation.",
+    "body": "Web scraping refers to the automated retrieval and parsing of information from websites. It is frequently used to collect product data, monitor pricing, aggregate public records, or build datasets for machine learning and competitive research.\n\nSuccessful scraping projects depend on more than HTML parsing. They also require attention to request patterns, pagination, JavaScript rendering, anti-bot behavior, and data cleaning. For production use, teams typically design resilient pipelines that can handle layout changes and partial failures.\n\nEthics and legality matter. Responsible scrapers respect site terms, rate limits, and the boundaries between public content, restricted data, and personally identifiable information.",
+    "tags": ["python", "automation", "data", "parsing"]
+  },
+  {
+    "id": 306,
+    "title": "Vector Databases",
+    "category": "AI Infrastructure",
+    "summary": "Datastores optimized for similarity search across embedding vectors instead of exact string matches.",
+    "body": "Vector databases are designed to index and query high-dimensional embeddings produced by machine learning models. Rather than retrieving documents by exact keywords alone, they support nearest-neighbor search so applications can return semantically related results.\n\nThey are widely used in retrieval-augmented generation systems, recommendation engines, and multimedia search. A strong vector database can combine approximate nearest-neighbor indexing, metadata filters, and low-latency retrieval into a workflow that scales beyond in-memory experimentation.\n\nThe surrounding system design is just as important as the datastore itself. Chunking strategy, embedding model choice, freshness guarantees, and evaluation methodology all influence how useful vector search feels in a real product.",
+    "tags": ["ai", "retrieval", "search", "data"]
+  },
+  {
+    "id": 307,
+    "title": "Feature Flags",
+    "category": "Delivery",
+    "summary": "Runtime switches that decouple deployment from release and reduce the blast radius of change.",
+    "body": "Feature flags allow teams to enable or disable functionality without redeploying code. They are commonly used to roll out features gradually, test variants, isolate risky changes, and preserve operational control during incidents.\n\nA disciplined flag strategy can speed up delivery, but unmanaged flags become technical debt. Long-lived flags clutter code paths, complicate testing, and make system behavior harder to reason about, which is why mature teams establish ownership and cleanup policies.\n\nIn modern product development, feature flags are often part of a broader progressive delivery approach. They work best when paired with observability, cohort targeting, and clear release criteria rather than being treated as a substitute for testing.",
+    "tags": ["release", "testing", "ops", "delivery"]
+  },
+  {
+    "id": 308,
+    "title": "Event-Driven Architecture",
+    "category": "Architecture",
+    "summary": "A model where systems communicate by publishing and reacting to events instead of direct request chains.",
+    "body": "Event-driven architecture organizes systems around emitted facts such as \"order placed\" or \"payment captured\" rather than synchronous function calls alone. Producers publish events, and downstream consumers respond independently, which can improve decoupling and scalability.\n\nThis style is particularly useful when multiple services need to react to the same business action. Analytics, notifications, fulfillment, and billing can all consume an event stream without tightly coupling themselves to the originating service's runtime behavior.\n\nThe trade-off is operational complexity. Teams must reason about delivery guarantees, replay behavior, schema evolution, and eventual consistency, so event-driven systems require strong observability and careful contract design.",
+    "tags": ["architecture", "events", "integration", "ops"]
+  },
+  {
+    "id": 309,
+    "title": "CSS Cascade Layers",
+    "category": "Frontend",
+    "summary": "A CSS feature that makes precedence more explicit by grouping styles into ordered layers.",
+    "body": "Cascade layers let authors define explicit ordering between groups of CSS rules before selector specificity is considered. This helps large front-end codebases control how resets, design tokens, utilities, components, and overrides interact.\n\nThe feature is especially useful in design systems and applications that mix framework defaults with local component styles. Instead of fighting specificity wars, teams can express intent by placing foundational rules in earlier layers and consumer overrides later in the cascade.\n\nCascade layers do not remove the need for naming discipline or component boundaries, but they provide a valuable additional tool for keeping CSS predictable as a project grows.",
+    "tags": ["css", "frontend", "design-system", "web"]
   }
 ]
